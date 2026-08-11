@@ -1,4 +1,4 @@
-FROM alpine:latest as uw-ssh-client
+FROM alpine:latest AS uw-ssh-client
 RUN apk update && apk add --no-cache \
   openssh-client \
   autossh \
